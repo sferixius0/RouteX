@@ -1,0 +1,7 @@
+.venv
+venv
+.git
+.env
+__pycache__
+*.pyc
+instance/*.sqlite3
